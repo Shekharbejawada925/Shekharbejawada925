@@ -1,16 +1,16 @@
-## Hi there 👋
+# Bejawada Shekhar
 
-<!--
-**Shekharbejawada925/Shekharbejawada925** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**M.Tech in Educational Technology, IIT Bombay** · Learning analytics · Applied AI · Software development
 
-Here are some ideas to get you started:
+I come from a computer science background. I use data to study how people learn and build software for learning. I’m especially interested in how we can tell whether an educational tool helps learners improve.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+- **[CausalEdu](https://github.com/Shekharbejawada925/LA_project)** — Compared observed pre/post lesson gains with randomized effect estimates from 88 experiments. The project shows why improvement after a lesson should not be read as the effect of the lesson itself.
+- **[Learning analytics: visual attention](https://github.com/Shekharbejawada925/LA_Reflect_Analysis)** — Used R to examine reading time and gaze patterns, and tested whether those measures were associated with comprehension.
+- **[Applied statistics portfolio](https://github.com/Shekharbejawada925/statistics-projects)** — Case studies on school staffing, funding, and sampling variability, with documented methods and limitations.
+- **[Online Course Management](https://github.com/Shekharbejawada925/online-course-management)** — React and TypeScript frontend for browsing courses, interacting with enrollment forms, and viewing course content and progress.
+
+**Tools:** Python, R, pandas, SciPy, React, TypeScript
+
+[LinkedIn](https://www.linkedin.com/in/shekhar925) · [Portfolio source](https://github.com/Shekharbejawada925/shekhar-portfolio)
